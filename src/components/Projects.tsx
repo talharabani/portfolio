@@ -42,6 +42,7 @@ import buildestimateproRealImg from "../assets/buildestimatepro.jpg";
 import devyorkImg from "../assets/devyork.svg";
 import devyorkRealImg from "../assets/devyork.jpg";
 import voxaImg from "../assets/voxa.jpg";
+import rolefitImg from "../assets/rolefit.jpg";
 
 export interface ProjectData {
   num: string;
@@ -112,6 +113,41 @@ const allProjects: ProjectData[] = [
   },
   {
     num: "02",
+    title: "ROLEFIT",
+    tagline: "Curated Roles & AI Job Matching Application Workspace",
+    category: "AI & Automation",
+    badge: "Job Match AI",
+    year: "2026",
+    status: "Live Application",
+    desc: "Upload your resume once. Get ranked job matches three times a day with clear fit scores, requirement gaps, and tailored application kits.",
+    fullSummary: [
+      "RoleFit is a curated roles and application workspace built around a Search, Match, and Track workflow. Candidates upload their resume once and receive ranked job matches three times a day with clear percentage fit scores and requirement gaps.",
+      "The dashboard organizes opportunities across Matches, Tracker, and Skipped views, tracks key metrics (Total Matches, Strong 80%+ matches, Applied, and Interviews), and provides tailored application kits alongside multi-faceted filters for region, job type, and minimum match percentage."
+    ],
+    features: [
+      "Resume-Based Fit Scoring: Upload your resume once to rank roles with clear percentage match scores and requirement gaps.",
+      "Automated Scheduled Scans: Delivers fresh ranked job matches three times a day with a live countdown to the next scan.",
+      "Tailored Application Kits: Generates ready-to-use application kits for top-matched roles.",
+      "Application Pipeline Tracker: Monitors Total Matches, Strong (80%+) roles, Applied jobs, Interviews, and Skipped listings.",
+      "Multi-Faceted Job Filtering: Filter by keyword, minimum match percentage slider, region (Remote, US, India, Europe), and employment type.",
+      "Clean Workspace UI: Dark-mode interface with Search, Match, and Track navigation and theme toggle."
+    ],
+    architecture: [
+      { component: "Job Matching Engine", tech: "Resume Parsing, Fit Scoring & Gap Analysis" },
+      { component: "Scheduled Scanner", tech: "3x Daily Automated Job Aggregation" },
+      { component: "Application Workspace", tech: "Matches, Tracker & Skipped Pipeline" },
+      { component: "Frontend UI", tech: "Next.js, TypeScript, Tailwind CSS" },
+      { component: "Cloud Deployment", tech: "Vercel Production App" }
+    ],
+    image: rolefitImg,
+    secondaryImage: rolefitImg,
+    tech: ["AI Matching", "Next.js", "TypeScript", "Tailwind CSS", "Job Aggregation", "Vercel"],
+    github: "#",
+    live: "https://rolesfit-eight.vercel.app/",
+    liveLabel: "Live Preview",
+  },
+  {
+    num: "03",
     title: "CHATWITHOUTTALK",
     tagline: "24/7 WhatsApp AI Employee for Sales & Customer Support",
     category: "AI & Automation",
@@ -146,7 +182,7 @@ const allProjects: ProjectData[] = [
     live: "https://chatwithouttalk.com/",
   },
   {
-    num: "03",
+    num: "04",
     title: "AGENTLINK",
     tagline: "AI Agent Remote Control Platform",
     category: "AI & Automation",
@@ -182,7 +218,7 @@ const allProjects: ProjectData[] = [
     live: "https://agentlink-mu.vercel.app/",
   },
   {
-    num: "04",
+    num: "05",
     title: "VAYPAR",
     tagline: "Multi-Business POS & Retail ERP Platform",
     category: "POS & ERP",
@@ -218,7 +254,7 @@ const allProjects: ProjectData[] = [
     live: "https://vaypar-nine.vercel.app/",
   },
   {
-    num: "05",
+    num: "06",
     title: "TUDOSTOCK PORTUGAL",
     tagline: "Custom Shopify B2B Storefront & Integrated POS",
     category: "POS & ERP",
@@ -252,7 +288,7 @@ const allProjects: ProjectData[] = [
     live: "https://tudostockportugal.vercel.app/en/wholesale",
   },
   {
-    num: "06",
+    num: "07",
     title: "DEVYORK",
     tagline: "Full-Stack Web Design & Digital Marketing Growth Engine",
     category: "Websites & Commercial",
@@ -284,7 +320,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.devyork.com/",
   },
   {
-    num: "07",
+    num: "08",
     title: "DEVELOPWORK",
     tagline: "Autonomous Company Operations & Skill-Based Task Allocation ERP",
     category: "AI & Automation",
@@ -316,7 +352,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.thedevelopwork.com/",
   },
   {
-    num: "08",
+    num: "09",
     title: "NEW ALI LAJPAL RENT A CAR",
     tagline: "Online Fleet Booking & Inter-City Car Rental Platform",
     category: "Websites & Commercial",
@@ -348,7 +384,7 @@ const allProjects: ProjectData[] = [
     live: "https://newalilajpal.com/",
   },
   {
-    num: "09",
+    num: "10",
     title: "LUXE SALOON",
     tagline: "Saloon Management & Smart POS Billing System",
     category: "POS & ERP",
@@ -380,7 +416,7 @@ const allProjects: ProjectData[] = [
     live: "https://saloon-portfolio.vercel.app/",
   },
   {
-    num: "10",
+    num: "11",
     title: "THE RHA BUILDERS",
     tagline: "Commercial Construction & Real Estate Development",
     category: "Websites & Commercial",
@@ -411,7 +447,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.therhabuilders.com/",
   },
   {
-    num: "11",
+    num: "12",
     title: "VELOCE",
     tagline: "3D Interactive Car Experience & WebGL Configurator",
     category: "3D & Interactive",
@@ -445,7 +481,7 @@ const allProjects: ProjectData[] = [
     live: "https://veloce-lime-five.vercel.app/",
   },
   {
-    num: "12",
+    num: "13",
     title: "MERIDIA",
     tagline: "3D Luxury Architectural Property & Walkthrough",
     category: "3D & Interactive",
@@ -479,7 +515,7 @@ const allProjects: ProjectData[] = [
     live: "https://3d-property-website.vercel.app/",
   },
   {
-    num: "13",
+    num: "14",
     title: "FOOD GUY",
     tagline: "Modern Fast-Food Ordering & Delivery Platform",
     category: "Websites & Commercial",
@@ -513,7 +549,7 @@ const allProjects: ProjectData[] = [
     live: "https://food-guy.vercel.app/",
   },
   {
-    num: "14",
+    num: "15",
     title: "3D NAMAZ VIEWER LEARNING PLATFORM",
     tagline: "Interactive Islamic Prayer Learning Platform",
     category: "3D & Interactive",
@@ -545,7 +581,7 @@ const allProjects: ProjectData[] = [
     live: "https://namaz-p10k.onrender.com/",
   },
   {
-    num: "15",
+    num: "16",
     title: "DELICIOUSBITES RESTAURANT PLATFORM",
     tagline: "Modern Food Ordering & Table Reservation",
     category: "Websites & Commercial",
@@ -575,7 +611,7 @@ const allProjects: ProjectData[] = [
     live: "https://thunderous-bonbon-a4564a.netlify.app/",
   },
   {
-    num: "16",
+    num: "17",
     title: "AL IMRAN NURSERY & LANDSCAPE",
     tagline: "E-Commerce Plant Nursery & Landscape Architecture Platform",
     category: "Websites & Commercial",
@@ -607,7 +643,7 @@ const allProjects: ProjectData[] = [
     live: "https://alimrannursery.store/",
   },
   {
-    num: "17",
+    num: "18",
     title: "GYMPRO FITNESS",
     tagline: "Elite Gym, Personal Training & Wellness Platform",
     category: "Websites & Commercial",
@@ -639,7 +675,7 @@ const allProjects: ProjectData[] = [
     live: "https://gympro-kappa-one.vercel.app/",
   },
   {
-    num: "18",
+    num: "19",
     title: "BUILDESTIMATE PRO",
     tagline: "Commercial Construction Material Takeoff & Cost Estimating",
     category: "Websites & Commercial",
@@ -671,7 +707,7 @@ const allProjects: ProjectData[] = [
     live: "https://buildestimatepro.pages.dev/",
   },
   {
-    num: "19",
+    num: "20",
     title: "ATTACK DETECTION SYSTEM FOR CPS",
     tagline: "Intrusion Detection & Prevention (IDS/IPS)",
     category: "Cybersecurity",
