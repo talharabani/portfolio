@@ -41,6 +41,7 @@ import buildestimateproImg from "../assets/buildestimatepro.svg";
 import buildestimateproRealImg from "../assets/buildestimatepro.jpg";
 import devyorkImg from "../assets/devyork.svg";
 import devyorkRealImg from "../assets/devyork.jpg";
+import voxaImg from "../assets/voxa.jpg";
 
 export interface ProjectData {
   num: string;
@@ -58,12 +59,59 @@ export interface ProjectData {
   tech: string[];
   github: string;
   live: string;
+  liveLabel?: string;
+  secondaryLive?: string;
+  secondaryLiveLabel?: string;
+  demoDetails?: string;
+  contactNote?: string;
   status: "Active Project" | "Live Application" | "Production Ready" | "Client Project";
 }
 
 const allProjects: ProjectData[] = [
   {
     num: "01",
+    title: "VOXA",
+    tagline: "AI Receptionist and CRM for Clinics and Hospitals",
+    category: "AI & Automation",
+    badge: "Voice AI & CRM",
+    year: "2026",
+    status: "Live Application",
+    desc: "VOXA answers patient calls, shares doctor availability and consultation fees, and books appointments. Reception teams can verify bookings, review conversations, and track call activity from one dashboard.",
+    fullSummary: [
+      "I built VOXA to manage the clinic reception workflow from the first phone call to a verified appointment. Patients can ask questions and book over the phone. Reception staff can see the booking in the dashboard, review the call, and manage doctor information in the same workspace. VOXA is designed for dental clinics, general clinics, specialist practices, and hospital reception teams.",
+      "A patient calls and asks which doctor is available and what the consultation costs. The AI receptionist answers using the clinic’s information. If the patient wants to book, the agent confirms the appointment over the phone. The booking appears in the dashboard, where reception staff can check the details and verify it."
+    ],
+    features: [
+      "AI Phone Receptionist: Answers incoming calls, handles common patient questions, and books appointments over the phone.",
+      "Appointment Management: Shows appointment details and status. Staff can review and verify bookings and see how many are awaiting confirmation or confirmed.",
+      "Doctor Management: Lets staff manage doctor profiles and consultation fees in one place.",
+      "Conversations: Shows call history with duration, sentiment, and lead score. Open any conversation to read what the caller and the agent said.",
+      "Analytics: Shows call activity, average call duration, leads captured, and conversion rate. Staff can also see who calls most often.",
+      "Knowledge: Keeps clinic information and common answers in one place for the AI agent to use during calls.",
+      "WhatsApp Automation: Lets teams add their WhatsApp number in Settings to set up automatic messages. The dashboard shows delivered and read counts.",
+      "Clinic Settings: Lets staff update clinic details and manage the WhatsApp setup."
+    ],
+    architecture: [
+      { component: "AI Phone Receptionist", tech: "Real-Time Voice Agent & Clinic Knowledge Base" },
+      { component: "Appointment & Doctor CRM", tech: "Booking Verification, Profiles & Consultation Fees" },
+      { component: "Call Intelligence", tech: "Transcripts, Duration, Sentiment & Lead Scoring" },
+      { component: "Analytics Dashboard", tech: "Call Activity, Leads Captured & Conversion Rate" },
+      { component: "WhatsApp Automation", tech: "Automated Messaging with Delivered & Read Tracking" },
+      { component: "Cloud Deployment", tech: "Vercel Production App" }
+    ],
+    demoDetails: "In the Loom demo, I call VOXA, ask about a doctor’s availability and fee, and book an appointment. Then I open that same booking in the dashboard, show how reception staff verify it, and open the transcript of the call. I also walk through Analytics and Settings.",
+    contactNote: "If you run a clinic or hospital, or build software for healthcare teams, get in touch to see how VOXA could work for your team.",
+    image: voxaImg,
+    secondaryImage: voxaImg,
+    tech: ["Voice AI", "Next.js", "TypeScript", "Clinic CRM", "Call Analytics", "WhatsApp Automation", "Tailwind CSS", "Vercel"],
+    github: "#",
+    live: "https://voice-agent-iota-one.vercel.app/",
+    liveLabel: "Explore VOXA",
+    secondaryLive: "https://voice-agent-iota-one.vercel.app/call/e4ebbb84-2802-408a-b2f8-85aa908fbf5c",
+    secondaryLiveLabel: "Test Call",
+  },
+  {
+    num: "02",
     title: "CHATWITHOUTTALK",
     tagline: "24/7 WhatsApp AI Employee for Sales & Customer Support",
     category: "AI & Automation",
@@ -98,7 +146,7 @@ const allProjects: ProjectData[] = [
     live: "https://chatwithouttalk.com/",
   },
   {
-    num: "02",
+    num: "03",
     title: "AGENTLINK",
     tagline: "AI Agent Remote Control Platform",
     category: "AI & Automation",
@@ -134,7 +182,7 @@ const allProjects: ProjectData[] = [
     live: "https://agentlink-mu.vercel.app/",
   },
   {
-    num: "03",
+    num: "04",
     title: "VAYPAR",
     tagline: "Multi-Business POS & Retail ERP Platform",
     category: "POS & ERP",
@@ -170,7 +218,7 @@ const allProjects: ProjectData[] = [
     live: "https://vaypar-nine.vercel.app/",
   },
   {
-    num: "04",
+    num: "05",
     title: "TUDOSTOCK PORTUGAL",
     tagline: "Custom Shopify B2B Storefront & Integrated POS",
     category: "POS & ERP",
@@ -204,7 +252,7 @@ const allProjects: ProjectData[] = [
     live: "https://tudostockportugal.vercel.app/en/wholesale",
   },
   {
-    num: "05",
+    num: "06",
     title: "DEVYORK",
     tagline: "Full-Stack Web Design & Digital Marketing Growth Engine",
     category: "Websites & Commercial",
@@ -236,7 +284,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.devyork.com/",
   },
   {
-    num: "06",
+    num: "07",
     title: "DEVELOPWORK",
     tagline: "Autonomous Company Operations & Skill-Based Task Allocation ERP",
     category: "AI & Automation",
@@ -268,7 +316,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.thedevelopwork.com/",
   },
   {
-    num: "07",
+    num: "08",
     title: "NEW ALI LAJPAL RENT A CAR",
     tagline: "Online Fleet Booking & Inter-City Car Rental Platform",
     category: "Websites & Commercial",
@@ -300,7 +348,7 @@ const allProjects: ProjectData[] = [
     live: "https://newalilajpal.com/",
   },
   {
-    num: "08",
+    num: "09",
     title: "LUXE SALOON",
     tagline: "Saloon Management & Smart POS Billing System",
     category: "POS & ERP",
@@ -332,7 +380,7 @@ const allProjects: ProjectData[] = [
     live: "https://saloon-portfolio.vercel.app/",
   },
   {
-    num: "09",
+    num: "10",
     title: "THE RHA BUILDERS",
     tagline: "Commercial Construction & Real Estate Development",
     category: "Websites & Commercial",
@@ -363,7 +411,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.therhabuilders.com/",
   },
   {
-    num: "10",
+    num: "11",
     title: "VELOCE",
     tagline: "3D Interactive Car Experience & WebGL Configurator",
     category: "3D & Interactive",
@@ -397,7 +445,7 @@ const allProjects: ProjectData[] = [
     live: "https://veloce-lime-five.vercel.app/",
   },
   {
-    num: "11",
+    num: "12",
     title: "MERIDIA",
     tagline: "3D Luxury Architectural Property & Walkthrough",
     category: "3D & Interactive",
@@ -431,7 +479,7 @@ const allProjects: ProjectData[] = [
     live: "https://3d-property-website.vercel.app/",
   },
   {
-    num: "12",
+    num: "13",
     title: "FOOD GUY",
     tagline: "Modern Fast-Food Ordering & Delivery Platform",
     category: "Websites & Commercial",
@@ -465,7 +513,7 @@ const allProjects: ProjectData[] = [
     live: "https://food-guy.vercel.app/",
   },
   {
-    num: "13",
+    num: "14",
     title: "3D NAMAZ VIEWER LEARNING PLATFORM",
     tagline: "Interactive Islamic Prayer Learning Platform",
     category: "3D & Interactive",
@@ -497,7 +545,7 @@ const allProjects: ProjectData[] = [
     live: "https://namaz-p10k.onrender.com/",
   },
   {
-    num: "14",
+    num: "15",
     title: "DELICIOUSBITES RESTAURANT PLATFORM",
     tagline: "Modern Food Ordering & Table Reservation",
     category: "Websites & Commercial",
@@ -527,7 +575,7 @@ const allProjects: ProjectData[] = [
     live: "https://thunderous-bonbon-a4564a.netlify.app/",
   },
   {
-    num: "15",
+    num: "16",
     title: "AL IMRAN NURSERY & LANDSCAPE",
     tagline: "E-Commerce Plant Nursery & Landscape Architecture Platform",
     category: "Websites & Commercial",
@@ -559,7 +607,7 @@ const allProjects: ProjectData[] = [
     live: "https://alimrannursery.store/",
   },
   {
-    num: "16",
+    num: "17",
     title: "GYMPRO FITNESS",
     tagline: "Elite Gym, Personal Training & Wellness Platform",
     category: "Websites & Commercial",
@@ -591,7 +639,7 @@ const allProjects: ProjectData[] = [
     live: "https://gympro-kappa-one.vercel.app/",
   },
   {
-    num: "17",
+    num: "18",
     title: "BUILDESTIMATE PRO",
     tagline: "Commercial Construction Material Takeoff & Cost Estimating",
     category: "Websites & Commercial",
@@ -623,7 +671,7 @@ const allProjects: ProjectData[] = [
     live: "https://buildestimatepro.pages.dev/",
   },
   {
-    num: "18",
+    num: "19",
     title: "ATTACK DETECTION SYSTEM FOR CPS",
     tagline: "Intrusion Detection & Prevention (IDS/IPS)",
     category: "Cybersecurity",
@@ -892,12 +940,12 @@ export default function Projects() {
                     }`}
                   >
                     {isExpanded ? (
-                      /* EXPANDED PROJECT CARD: Full Image Showcase + 2 Actions */
+                      /* EXPANDED PROJECT CARD: Full Image Showcase + Short Description + Actions */
                       <div className="relative w-full h-full p-2.5 sm:p-3.5 flex flex-col justify-between overflow-hidden">
                         {/* Full Showcase Image Container */}
                         <div 
                           onClick={() => setSelectedProject(p)}
-                          className="relative flex-1 w-full rounded-xl overflow-hidden border border-zinc-800 bg-[#07080d] group cursor-pointer shadow-xl flex items-center justify-center min-h-[360px]"
+                          className="relative flex-1 w-full rounded-xl overflow-hidden border border-zinc-800 bg-[#07080d] group cursor-pointer shadow-xl flex items-center justify-center min-h-[250px] sm:min-h-[290px]"
                         >
                           <img
                             src={p.secondaryImage || p.image}
@@ -906,34 +954,90 @@ export default function Projects() {
                           />
                         </div>
 
-                        {/* Bottom Action Footer with only 2 Buttons */}
-                        <div className="relative z-10 flex items-center gap-2 pt-2.5 sm:pt-3">
-                          <button
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setSelectedProject(p);
-                            }}
-                            className="flex-1 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider py-2.5 sm:py-3 px-3 rounded-xl shadow-lg shadow-crimson-950/80 transition flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.01] active:scale-[0.99]"
-                          >
-                            <span>View Full Case Study</span>
-                            <FaExternalLinkAlt className="text-[10px]" />
-                          </button>
+                        {/* Short Description Under Cover */}
+                        <div
+                          onClick={() => setSelectedProject(p)}
+                          className="pt-2.5 px-1 cursor-pointer"
+                        >
+                          <div className="flex items-center justify-between gap-2 mb-1">
+                            <h3 className="text-xs sm:text-sm font-black uppercase tracking-wide text-white truncate">
+                              {p.title} <span className="text-zinc-500 font-semibold normal-case">— {p.tagline}</span>
+                            </h3>
+                            <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider text-crimson-400 bg-crimson-950/50 border border-crimson-900/40 px-2 py-0.5 rounded">
+                              {p.badge}
+                            </span>
+                          </div>
+                          <p className="text-[11px] sm:text-xs text-zinc-400 line-clamp-2 leading-relaxed">
+                            {p.desc}
+                          </p>
+                        </div>
 
-                          {p.live && p.live !== "#" && (
-                            <a
-                              href={p.live}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              onClick={(e) => e.stopPropagation()}
-                              className="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-zinc-500 text-zinc-200 text-xs font-bold uppercase tracking-wider py-2.5 sm:py-3 px-3.5 sm:px-4 rounded-xl transition flex items-center justify-center gap-1.5 hover:scale-[1.01] active:scale-[0.99]"
-                            >
-                              <span>Live Preview</span>
-                              {p.live.includes("drive.google.com") ? (
-                                <FaPlay className="text-[9px]" />
-                              ) : (
-                                <FaExternalLinkAlt className="text-[9px]" />
+                        {/* Bottom Action Footer */}
+                        <div className="relative z-10 flex flex-wrap items-center gap-2 pt-2.5 sm:pt-3">
+                          {p.secondaryLive ? (
+                            <>
+                              {p.live && p.live !== "#" && (
+                                <a
+                                  href={p.live}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  onClick={(e) => e.stopPropagation()}
+                                  className="flex-1 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider py-2.5 sm:py-3 px-3 rounded-xl shadow-lg shadow-crimson-950/80 transition flex items-center justify-center gap-1.5 hover:scale-[1.01] active:scale-[0.99]"
+                                >
+                                  <span>{p.liveLabel || "Explore"}</span>
+                                  <FaExternalLinkAlt className="text-[9px]" />
+                                </a>
                               )}
-                            </a>
+                              <a
+                                href={p.secondaryLive}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={(e) => e.stopPropagation()}
+                                className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider py-2.5 sm:py-3 px-3 rounded-xl shadow-lg shadow-emerald-950/60 transition flex items-center justify-center gap-1.5 hover:scale-[1.01] active:scale-[0.99]"
+                              >
+                                <span>{p.secondaryLiveLabel || "Test Call"}</span>
+                                <FaExternalLinkAlt className="text-[9px]" />
+                              </a>
+                              <button
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  setSelectedProject(p);
+                                }}
+                                className="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-zinc-500 text-zinc-200 text-xs font-bold uppercase tracking-wider py-2.5 sm:py-3 px-3.5 rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer hover:scale-[1.01] active:scale-[0.99]"
+                              >
+                                <span>Details</span>
+                              </button>
+                            </>
+                          ) : (
+                            <>
+                              <button
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  setSelectedProject(p);
+                                }}
+                                className="flex-1 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider py-2.5 sm:py-3 px-3 rounded-xl shadow-lg shadow-crimson-950/80 transition flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.01] active:scale-[0.99]"
+                              >
+                                <span>View Full Case Study</span>
+                                <FaExternalLinkAlt className="text-[10px]" />
+                              </button>
+
+                              {p.live && p.live !== "#" && (
+                                <a
+                                  href={p.live}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  onClick={(e) => e.stopPropagation()}
+                                  className="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-zinc-500 text-zinc-200 text-xs font-bold uppercase tracking-wider py-2.5 sm:py-3 px-3.5 sm:px-4 rounded-xl transition flex items-center justify-center gap-1.5 hover:scale-[1.01] active:scale-[0.99]"
+                                >
+                                  <span>{p.liveLabel || "Live Preview"}</span>
+                                  {p.live.includes("drive.google.com") ? (
+                                    <FaPlay className="text-[9px]" />
+                                  ) : (
+                                    <FaExternalLinkAlt className="text-[9px]" />
+                                  )}
+                                </a>
+                              )}
+                            </>
                           )}
                         </div>
                       </div>
@@ -1075,6 +1179,38 @@ export default function Projects() {
                       </span>
                     </div>
                   </div>
+
+                  {/* Short Description Under Cover */}
+                  <p className="mt-2.5 text-xs text-zinc-400 line-clamp-2 leading-relaxed">
+                    {p.desc}
+                  </p>
+
+                  {p.secondaryLive && (
+                    <div className="mt-3 pt-3 border-t border-zinc-800/80 flex items-center gap-2">
+                      {p.live && p.live !== "#" && (
+                        <a
+                          href={p.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="flex-1 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-[11px] uppercase tracking-wider py-2 px-3 rounded-lg transition flex items-center justify-center gap-1.5"
+                        >
+                          <span>{p.liveLabel || "Explore"}</span>
+                          <FaExternalLinkAlt className="text-[9px]" />
+                        </a>
+                      )}
+                      <a
+                        href={p.secondaryLive}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[11px] uppercase tracking-wider py-2 px-3 rounded-lg transition flex items-center justify-center gap-1.5"
+                      >
+                        <span>{p.secondaryLiveLabel || "Test Call"}</span>
+                        <FaExternalLinkAlt className="text-[9px]" />
+                      </a>
+                    </div>
+                  )}
                 </motion.div>
               ))}
             </AnimatePresence>
@@ -1130,12 +1266,24 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1.5 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow-md shadow-crimson-950/60"
                     >
-                      <span>{selectedProject.live.includes("drive.google.com") ? "Video Demo" : "Live App"}</span>
+                      <span>{selectedProject.liveLabel || (selectedProject.live.includes("drive.google.com") ? "Video Demo" : "Live App")}</span>
                       {selectedProject.live.includes("drive.google.com") ? (
                         <FaPlay className="text-[9px]" />
                       ) : (
                         <FaExternalLinkAlt className="text-[10px]" />
                       )}
+                    </a>
+                  )}
+
+                  {selectedProject.secondaryLive && (
+                    <a
+                      href={selectedProject.secondaryLive}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow-md shadow-emerald-950/60"
+                    >
+                      <span>{selectedProject.secondaryLiveLabel || "Test Call"}</span>
+                      <FaExternalLinkAlt className="text-[10px]" />
                     </a>
                   )}
 
@@ -1392,11 +1540,12 @@ export default function Projects() {
                         </div>
 
                         <h3 className="text-sm sm:text-base font-black uppercase text-white tracking-wide mb-2">
-                          Deployment &amp; Metrics
+                          {selectedProject.demoDetails ? "What the Demo Shows" : "Deployment & Metrics"}
                         </h3>
 
                         <p className="text-xs sm:text-[13px] text-zinc-400 leading-relaxed font-normal">
-                          Successfully deployed on cloud edge infrastructure with automated CI/CD pipelines, SSL encryption, and high-uptime availability.
+                          {selectedProject.demoDetails ||
+                            "Successfully deployed on cloud edge infrastructure with automated CI/CD pipelines, SSL encryption, and high-uptime availability."}
                         </p>
                       </div>
 
@@ -1408,6 +1557,44 @@ export default function Projects() {
 
                   </div>
                 </div>
+
+                {/* ======================================================== */}
+                {/* COMPLETE FEATURES TABLE / GRID (when > 4 features)        */}
+                {/* ======================================================== */}
+                {selectedProject.features.length > 4 && (
+                  <div className="p-6 sm:p-8 rounded-3xl bg-[#0c0d15] border border-zinc-850 mb-12">
+                    <div className="flex items-center justify-between gap-2 mb-5 pb-3 border-b border-zinc-800">
+                      <div className="flex items-center gap-2">
+                        <FaCheckCircle className="text-crimson-500 text-sm" />
+                        <h3 className="text-base sm:text-lg font-black uppercase text-white tracking-wide">
+                          Complete Features &amp; Capabilities
+                        </h3>
+                      </div>
+                      <span className="text-[10px] font-mono text-crimson-400 bg-crimson-950/60 border border-crimson-900/40 px-2.5 py-0.5 rounded">
+                        {selectedProject.features.length} Features
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                      {selectedProject.features.map((feat, i) => {
+                        const [featTitle, ...featRest] = feat.split(":");
+                        return (
+                          <div
+                            key={i}
+                            className="bg-[#12131c] border border-zinc-800 p-4 rounded-xl flex flex-col gap-1"
+                          >
+                            <span className="text-xs sm:text-sm font-bold text-white uppercase tracking-wide">
+                              {featTitle}
+                            </span>
+                            <span className="text-xs text-zinc-400 leading-relaxed">
+                              {featRest.join(":").trim() || featTitle}
+                            </span>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
 
                 {/* ======================================================== */}
                 {/* ROW 3: DETAILED ARCHITECTURE SPECS & TECH BADGES         */}
@@ -1501,7 +1688,8 @@ export default function Projects() {
                       Ready to experience {selectedProject.title}?
                     </h3>
                     <p className="text-xs sm:text-sm text-zinc-400">
-                      Launch the live application in a new tab or inspect the full code repository.
+                      {selectedProject.contactNote ||
+                        "Launch the live application in a new tab or inspect the full code repository."}
                     </p>
                   </div>
 
@@ -1513,7 +1701,18 @@ export default function Projects() {
                         rel="noopener noreferrer"
                         className="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-5 py-2.5 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow-lg shadow-crimson-950/70"
                       >
-                        <span>Launch Live App</span>
+                        <span>{selectedProject.liveLabel || "Launch Live App"}</span>
+                        <FaExternalLinkAlt className="text-[10px]" />
+                      </a>
+                    )}
+                    {selectedProject.secondaryLive && (
+                      <a
+                        href={selectedProject.secondaryLive}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition shadow-lg shadow-emerald-950/60"
+                      >
+                        <span>{selectedProject.secondaryLiveLabel || "Test Call"}</span>
                         <FaExternalLinkAlt className="text-[10px]" />
                       </a>
                     )}
