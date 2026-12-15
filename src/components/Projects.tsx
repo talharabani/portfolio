@@ -1083,33 +1083,33 @@ export default function Projects() {
                             </>
                           ) : (
                             <>
-                              <button
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  setSelectedProject(p);
-                                }}
-                                className="flex-1 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider py-2.5 sm:py-3 px-3 rounded-xl shadow-lg shadow-crimson-950/80 transition flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.01] active:scale-[0.99]"
-                              >
-                                <span>View Full Case Study</span>
-                                <FaExternalLinkAlt className="text-[10px]" />
-                              </button>
-
                               {p.live && p.live !== "#" && (
                                 <a
                                   href={p.live}
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   onClick={(e) => e.stopPropagation()}
-                                  className="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-zinc-500 text-zinc-200 text-xs font-bold uppercase tracking-wider py-2.5 sm:py-3 px-3.5 sm:px-4 rounded-xl transition flex items-center justify-center gap-1.5 hover:scale-[1.01] active:scale-[0.99]"
+                                  className="flex-1 bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs uppercase tracking-wider py-2.5 sm:py-3 px-3 rounded-xl shadow-lg shadow-crimson-950/80 transition flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99]"
                                 >
                                   <span>{p.liveLabel || "Live Preview"}</span>
                                   {p.live.includes("drive.google.com") ? (
                                     <FaPlay className="text-[9px]" />
                                   ) : (
-                                    <FaExternalLinkAlt className="text-[9px]" />
+                                    <FaExternalLinkAlt className="text-[10px]" />
                                   )}
                                 </a>
                               )}
+
+                              <button
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  setSelectedProject(p);
+                                }}
+                                className={`${!(p.live && p.live !== "#") ? "flex-1" : ""} bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-zinc-500 text-zinc-200 text-xs font-bold uppercase tracking-wider py-2.5 sm:py-3 px-3.5 sm:px-4 rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer hover:scale-[1.01] active:scale-[0.99]`}
+                              >
+                                <span>View Full Case Study</span>
+                                <FaExternalLinkAlt className="text-[9px]" />
+                              </button>
                             </>
                           )}
                         </div>
