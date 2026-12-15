@@ -154,7 +154,7 @@ const allProjects: ProjectData[] = [
     category: "AI & Automation",
     badge: "AI Video Studio",
     year: "2026",
-    status: "Production Ready",
+    status: "Live Application",
     desc: "An AI-powered video editor and caption generator built with the MERN stack and Groq models. Upload videos to automatically transcribe audio, apply styled caption themes and animations, edit timelines, layers, filters, effects, and voice tracks, and export captioned MP4, SRT, or VTT files.",
     fullSummary: [
       "CaptionFlow is a full-featured, CapCut-style web video editor and AI caption generator. Creators upload a video (MP4, MOV, MKV, WEBM, AVI) and CaptionFlow automatically transcribes the audio using Groq LLM and speech models, syncs frame-accurate caption cues, and lets users customize every detail in an interactive studio.",
@@ -180,7 +180,8 @@ const allProjects: ProjectData[] = [
     secondaryImage: captionflowImg,
     tech: ["MERN Stack", "Node.js", "Express.js", "React", "MongoDB", "Groq API", "AI Transcription", "Video Rendering", "Render"],
     github: "#",
-    live: "#",
+    live: "https://captionflow-frontend.onrender.com/",
+    liveLabel: "Live Preview",
   },
   {
     num: "04",
