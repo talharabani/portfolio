@@ -43,6 +43,7 @@ import devyorkImg from "../assets/devyork.svg";
 import devyorkRealImg from "../assets/devyork.jpg";
 import voxaImg from "../assets/voxa.jpg";
 import rolefitImg from "../assets/rolefit.jpg";
+import captionflowImg from "../assets/captionflow.jpg";
 
 export interface ProjectData {
   num: string;
@@ -148,6 +149,41 @@ const allProjects: ProjectData[] = [
   },
   {
     num: "03",
+    title: "CAPTIONFLOW",
+    tagline: "AI Caption Generator & CapCut-Style Video Studio",
+    category: "AI & Automation",
+    badge: "AI Video Studio",
+    year: "2026",
+    status: "Production Ready",
+    desc: "An AI-powered video editor and caption generator built with the MERN stack and Groq models. Upload videos to automatically transcribe audio, apply styled caption themes and animations, edit timelines, layers, filters, effects, and voice tracks, and export captioned MP4, SRT, or VTT files.",
+    fullSummary: [
+      "CaptionFlow is a full-featured, CapCut-style web video editor and AI caption generator. Creators upload a video (MP4, MOV, MKV, WEBM, AVI) and CaptionFlow automatically transcribes the audio using Groq LLM and speech models, syncs frame-accurate caption cues, and lets users customize every detail in an interactive studio.",
+      "Built on the MERN stack (MongoDB, Express.js, React, Node.js) with both frontend and backend deployed on Render, CaptionFlow pairs AI transcription with a multi-track timeline studio. Users can switch between caption themes and templates (such as TikTok, Pop, and Colour Fill), adjust sync offset and cue timing, edit fonts, size, letter spacing, and line height, apply filters, effects, shapes, and voice/audio edits, and render/download final MP4 videos plus SRT and VTT subtitle files."
+    ],
+    features: [
+      "AI Audio Transcription & Caption Sync: Automatically transcribes video audio via Groq models into timed caption cues with millisecond sync offset controls.",
+      "Themes, Templates & Animation Presets: Multiple caption styles and presets (such as TikTok, Pop, and Colour Fill) with customizable font family, size, letter spacing, and line height.",
+      "CapCut-Style Multi-Track Studio: Interactive timeline with separate Video, Audio waveform, and Caption tracks, plus precision cue splitting, timing, and inspector controls.",
+      "Layers, Text, Assets, Shapes & Canvas: Full visual editing tools including overlays, custom text layers, shapes, canvas ratios, filters, and visual effects.",
+      "Voice & Audio Editing: Built-in audio waveform visualization, sound controls, and voice track editing inside the studio.",
+      "Multi-Format Export & Render: Render captioned videos in high resolution (e.g. 1080x1920) and download as MP4, SRT, or VTT."
+    ],
+    architecture: [
+      { component: "AI Transcription Engine", tech: "Groq LLM & Speech Transcription Pipeline" },
+      { component: "Studio Frontend", tech: "React, Multi-Track Timeline & Canvas Editor" },
+      { component: "Backend & Media API", tech: "Node.js, Express.js & Video Render Pipeline" },
+      { component: "Database & Projects", tech: "MongoDB (MERN Stack)" },
+      { component: "Export Formats", tech: "MP4 Video Render, SRT & VTT Subtitles" },
+      { component: "Cloud Deployment", tech: "Render (Frontend & Backend Services)" }
+    ],
+    image: captionflowImg,
+    secondaryImage: captionflowImg,
+    tech: ["MERN Stack", "Node.js", "Express.js", "React", "MongoDB", "Groq API", "AI Transcription", "Video Rendering", "Render"],
+    github: "#",
+    live: "#",
+  },
+  {
+    num: "04",
     title: "CHATWITHOUTTALK",
     tagline: "24/7 WhatsApp AI Employee for Sales & Customer Support",
     category: "AI & Automation",
@@ -182,7 +218,7 @@ const allProjects: ProjectData[] = [
     live: "https://chatwithouttalk.com/",
   },
   {
-    num: "04",
+    num: "05",
     title: "AGENTLINK",
     tagline: "AI Agent Remote Control Platform",
     category: "AI & Automation",
@@ -218,7 +254,7 @@ const allProjects: ProjectData[] = [
     live: "https://agentlink-mu.vercel.app/",
   },
   {
-    num: "05",
+    num: "06",
     title: "VAYPAR",
     tagline: "Multi-Business POS & Retail ERP Platform",
     category: "POS & ERP",
@@ -254,7 +290,7 @@ const allProjects: ProjectData[] = [
     live: "https://vaypar-nine.vercel.app/",
   },
   {
-    num: "06",
+    num: "07",
     title: "TUDOSTOCK PORTUGAL",
     tagline: "Custom Shopify B2B Storefront & Integrated POS",
     category: "POS & ERP",
@@ -288,7 +324,7 @@ const allProjects: ProjectData[] = [
     live: "https://tudostockportugal.vercel.app/en/wholesale",
   },
   {
-    num: "07",
+    num: "08",
     title: "DEVYORK",
     tagline: "Full-Stack Web Design & Digital Marketing Growth Engine",
     category: "Websites & Commercial",
@@ -320,7 +356,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.devyork.com/",
   },
   {
-    num: "08",
+    num: "09",
     title: "DEVELOPWORK",
     tagline: "Autonomous Company Operations & Skill-Based Task Allocation ERP",
     category: "AI & Automation",
@@ -352,7 +388,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.thedevelopwork.com/",
   },
   {
-    num: "09",
+    num: "10",
     title: "NEW ALI LAJPAL RENT A CAR",
     tagline: "Online Fleet Booking & Inter-City Car Rental Platform",
     category: "Websites & Commercial",
@@ -384,7 +420,7 @@ const allProjects: ProjectData[] = [
     live: "https://newalilajpal.com/",
   },
   {
-    num: "10",
+    num: "11",
     title: "LUXE SALOON",
     tagline: "Saloon Management & Smart POS Billing System",
     category: "POS & ERP",
@@ -416,7 +452,7 @@ const allProjects: ProjectData[] = [
     live: "https://saloon-portfolio.vercel.app/",
   },
   {
-    num: "11",
+    num: "12",
     title: "THE RHA BUILDERS",
     tagline: "Commercial Construction & Real Estate Development",
     category: "Websites & Commercial",
@@ -447,7 +483,7 @@ const allProjects: ProjectData[] = [
     live: "https://www.therhabuilders.com/",
   },
   {
-    num: "12",
+    num: "13",
     title: "VELOCE",
     tagline: "3D Interactive Car Experience & WebGL Configurator",
     category: "3D & Interactive",
@@ -481,7 +517,7 @@ const allProjects: ProjectData[] = [
     live: "https://veloce-lime-five.vercel.app/",
   },
   {
-    num: "13",
+    num: "14",
     title: "MERIDIA",
     tagline: "3D Luxury Architectural Property & Walkthrough",
     category: "3D & Interactive",
@@ -515,7 +551,7 @@ const allProjects: ProjectData[] = [
     live: "https://3d-property-website.vercel.app/",
   },
   {
-    num: "14",
+    num: "15",
     title: "FOOD GUY",
     tagline: "Modern Fast-Food Ordering & Delivery Platform",
     category: "Websites & Commercial",
@@ -549,7 +585,7 @@ const allProjects: ProjectData[] = [
     live: "https://food-guy.vercel.app/",
   },
   {
-    num: "15",
+    num: "16",
     title: "3D NAMAZ VIEWER LEARNING PLATFORM",
     tagline: "Interactive Islamic Prayer Learning Platform",
     category: "3D & Interactive",
@@ -581,7 +617,7 @@ const allProjects: ProjectData[] = [
     live: "https://namaz-p10k.onrender.com/",
   },
   {
-    num: "16",
+    num: "17",
     title: "DELICIOUSBITES RESTAURANT PLATFORM",
     tagline: "Modern Food Ordering & Table Reservation",
     category: "Websites & Commercial",
@@ -611,7 +647,7 @@ const allProjects: ProjectData[] = [
     live: "https://thunderous-bonbon-a4564a.netlify.app/",
   },
   {
-    num: "17",
+    num: "18",
     title: "AL IMRAN NURSERY & LANDSCAPE",
     tagline: "E-Commerce Plant Nursery & Landscape Architecture Platform",
     category: "Websites & Commercial",
@@ -643,7 +679,7 @@ const allProjects: ProjectData[] = [
     live: "https://alimrannursery.store/",
   },
   {
-    num: "18",
+    num: "19",
     title: "GYMPRO FITNESS",
     tagline: "Elite Gym, Personal Training & Wellness Platform",
     category: "Websites & Commercial",
@@ -675,7 +711,7 @@ const allProjects: ProjectData[] = [
     live: "https://gympro-kappa-one.vercel.app/",
   },
   {
-    num: "19",
+    num: "20",
     title: "BUILDESTIMATE PRO",
     tagline: "Commercial Construction Material Takeoff & Cost Estimating",
     category: "Websites & Commercial",
@@ -707,7 +743,7 @@ const allProjects: ProjectData[] = [
     live: "https://buildestimatepro.pages.dev/",
   },
   {
-    num: "20",
+    num: "21",
     title: "ATTACK DETECTION SYSTEM FOR CPS",
     tagline: "Intrusion Detection & Prevention (IDS/IPS)",
     category: "Cybersecurity",
